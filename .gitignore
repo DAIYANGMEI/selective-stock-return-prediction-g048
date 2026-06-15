@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local data and generated experiment artifacts
+G048_source_code/data/
+G048_source_code/*.pkl
+G048_source_code/*.csv
+G048_source_code/*.png
+G048_source_code/*.pdf
+G048_source_code/*.pt
+G048_source_code/*.pth
+G048_source_code/*.ckpt
+
+# Common editor files
+.idea/
+.vscode/
